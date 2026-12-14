@@ -1,0 +1,13 @@
+[Unit]
+Description=Miyagi Hot API (Node.js)
+After=network.target postgresql.service
+
+[Service]
+WorkingDirectory=/opt/miyagi-hot/backend
+EnvironmentFile=/opt/miyagi-hot/backend/.env
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+User=www-data
+
+[Install]
+WantedBy=multi-user.target

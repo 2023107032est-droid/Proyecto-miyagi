@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-orange-50 text-brand-dark; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+.btn { @apply inline-block rounded-full bg-brand-red px-5 py-2 font-bold text-white shadow hover:bg-brand-orange transition; }
+.btn-gold { @apply inline-block rounded-full bg-brand-gold px-5 py-2 font-bold text-brand-dark shadow hover:brightness-95 transition; }
+.card { @apply rounded-2xl bg-white p-4 shadow-md; }
+.input { @apply w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-brand-orange focus:outline-none; }
